@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aile — Семейный ресторан в Ташкенте (Юнусабад)</title>
+  <meta name="description" content="Семейный ресторан Aile в Ташкенте (Юнусабад, 19-й квартал, 119): турецкая, европейская и узбекская кухня Халяль, мангал, большая детская игровая зона «Pixel», банкетные и VIP-залы.">
+  <meta name="theme-color" content="#070709">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23de933e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='36' fill='%230b0b0d'%3EA%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aile — Семейный ресторан в Ташкенте">
+  <meta property="og:description" content="Три кухни Халяль, живой огонь, детская зона «Pixel» и уютные залы на Юнусабаде. Ежедневно с 10:00 до 22:00.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aile — на главную">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name">Aile</span>
+          <span class="brand-sub">Ташкент · Юнусабад</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#features">Преимущества</a>
+        <a href="#trust">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button type="button" class="btn btn-primary btn-sm" data-open-booking="Основной зал">Забронировать</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Семейный ресторан · Юнусабад, 19-й квартал
+          </p>
+          <h1 id="heroTitle" class="hero-title">Семейный ужин в Ташкенте, где отдыхают и взрослые, и дети</h1>
+          <p class="hero-lead">Мангал и три кухни Халяль, просторная детская игровая зона «Pixel» и уютные залы для тёплых встреч, дней рождения и больших банкетов.</p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking="Основной зал">
+              Забронировать стол
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10h11m0 0-4.25-4.25M15.5 10l-4.25 4.25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt>График</dt>
+              <dd>Ежедневно, 10:00–22:00</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/aile_restaurant/" target="_blank" rel="noopener noreferrer">68.8K+ подписчиков</a></dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Ориентир</dt>
+              <dd>рядом с ТЦ Atlas</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-card tilt-card" data-tilt data-tilt-max="6">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="hero-media">
+              <img
+                src="./assets/hero-table.jpg"
+                alt="Фирменный мангал, кебабы, бон-филе и свежая выпечка на тёмном столе в ресторане Aile"
+                width="1344"
+                height="756"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <div class="hero-media-scrim" aria-hidden="true"></div>
+            </div>
+
+            <div class="float-chip float-top-left" aria-hidden="true">
+              <span class="chip-kicker">Кухня</span>
+              <span class="chip-value">Халяль · 3 кухни</span>
+            </div>
+
+            <div class="float-chip float-top-right" aria-hidden="true">
+              <span class="chip-kicker">Для детей</span>
+              <span class="chip-value">Зона «Pixel»</span>
+            </div>
+
+            <div class="float-chip float-bottom" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>ул. Юнус-Ота, 119 · м. «Туркестан»</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bento-section section-pad" id="features" aria-labelledby="featuresTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Преимущества и кухня</p>
+          <h2 id="featuresTitle">Всё для тёплого вечера — под одной крышей</h2>
+          <p class="section-lead">Продуманное меню, комфортная посадка и живое пространство, куда удобно прийти вдвоём, с детьми или большой семьёй.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-4 card-grill reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="card-badge">Хит кухни</span>
+                <span class="card-index" aria-hidden="true">01</span>
+              </div>
+              <h3>Живой огонь и турецкая классика</h3>
+              <p>Адана и Урфа кебабы, сочный Искендер, бейти-донар, кузу-шиш и нежное бон-филе Алиназик. Подаём с пылу с жару на всю компанию или к индивидуальному ужину.</p>
+              <ul class="tag-list" aria-label="Популярные блюда">
+                <li>Адана и Урфа</li>
+                <li>Искендер кебаб</li>
+                <li>Бейти-донар</li>
+                <li>Бон-филе Алиназик</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card span-2 card-accent-soft reveal" data-tilt data-tilt-max="5">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3l2.2 4.46L19.1 8.2l-3.55 3.46.84 4.89L12 14.23l-4.39 2.32.84-4.89L4.9 8.2l4.9-.74L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="card-index" aria-hidden="true">02</span>
+              </div>
+              <h3>Игровая зона «Pixel»</h3>
+              <p>Просторная детская площадка прямо внутри ресторана. Дети увлечены игрой, а вы спокойно ужинаете и общаетесь.</p>
+              <button type="button" class="text-link" data-open-booking="Стол у детской зоны «Pixel»">
+                Стол рядом с зоной →
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card span-2 reveal" data-tilt data-tilt-max="5">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21c4.97 0 9-4.03 9-9H3c0 4.97 4.03 9 9 9zM5.5 9h13M8 5.5h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="card-index" aria-hidden="true">03</span>
+              </div>
+              <h3>Три кухни · 100% Халяль</h3>
+              <p>Турецкая, европейская и узбекская кухня в одном меню: от пасты и пиде до наваристого харчо и маржимек чорба.</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-4 card-media reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <img
+              class="bento-bg-img"
+              src="./assets/banquet-hall.jpg"
+              alt="Вечерний банкетный и семейный зал ресторана Aile с тёплым светом и просторной посадкой"
+              width="1200"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="bento-media-scrim" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="card-badge card-badge-light">Торжества</span>
+                <span class="card-index" aria-hidden="true">04</span>
+              </div>
+              <h3>Банкеты, VIP-залы и дни рождения</h3>
+              <p>Просторные залы для семейных праздников, деловых встреч и детских дней рождения. Продуманная рассадка и ровная подача блюд без суеты.</p>
+              <button type="button" class="text-link" data-open-booking="VIP-зал / Банкет">
+                Запросить зал →
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card span-3 reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 12a8 8 0 1 1 16 0M9 11h.01M15 11h.01M8.5 15c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="card-index" aria-hidden="true">05</span>
+              </div>
+              <h3>Отдельное детское меню</h3>
+              <p>Суп с фрикадельками, домашняя лапша, мини-бургеры и наггетсы. Готовим мягко, без остроты и лишних специй — так, чтобы ели даже самые привереды.</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-3 reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" stroke="currentColor" stroke-width="1.6"/>
+                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </span>
+                <span class="card-index" aria-hidden="true">06</span>
+              </div>
+              <h3>Парковка и своя доставка</h3>
+              <p>Бесплатная парковка прямо у входа рядом с ТЦ Atlas и станцией метро «Туркестан». Не хотите выходить из дома — привезём горячий ужин собственной доставкой.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section section-pad" id="trust" aria-labelledby="trustTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Доверие гостей</p>
+          <h2 id="trustTitle">Почему семьи возвращаются в Aile</h2>
+          <p class="section-lead">Стабильная кухня, внимание к детям и удобная локация на Юнусабаде, проверенная тысячами визитов.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <strong class="metric-value">68.8K+</strong>
+            <span class="metric-label">подписчиков в @aile_restaurant</span>
+          </div>
+          <div class="metric-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <strong class="metric-value">221+</strong>
+            <span class="metric-label">отзывов гостей в Google · до 4.8★ на картах</span>
+          </div>
+          <div class="metric-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <strong class="metric-value">3 кухни</strong>
+            <span class="metric-label">турецкая, европейская и узбекская</span>
+          </div>
+          <div class="metric-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <strong class="metric-value">10:00–22:00</strong>
+            <span class="metric-label">открыты каждый день без выходных</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Наконец-то можно спокойно поужинать всей семьёй. Дети сразу убегают в игровую «Pixel», а мы успеваем и поговорить, и горячие кебабы попробовать.»</blockquote>
+            <figcaption>
+              <strong>Дильноза К.</strong>
+              <span>Семейный ужин в выходной</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Очень достойное мясо: брали бейти-донар, бон-филе и чечевичный суп. Порции щедрые, зал чистый и уютный, с парковкой у входа проблем не было.»</blockquote>
+            <figcaption>
+              <strong>Тимур А.</strong>
+              <span>Обед с коллегами и семьёй</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal" data-tilt data-tilt-max="4">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Отмечали день рождения дочки. Отдельное детское меню сильно выручило, взрослым понравились шашлыки и паста. Все гости ушли довольными.»</blockquote>
+            <figcaption>
+              <strong>Нигора Р.</strong>
+              <span>Детский день рождения</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="reviews-note reveal">По мотивам реальных отзывов гостей на Google Maps, Яндекс Картах и 2ГИС.</p>
+
+        <div class="cta-banner reveal" data-tilt data-tilt-max="2">
+          <div class="tilt-glare" aria-hidden="true"></div>
+          <div class="cta-banner-copy">
+            <h3>Планируете вечер или семейный праздник?</h3>
+            <p>Забронируйте стол заранее — особенно в пятницу и выходные, чтобы выбрать удобную посадку рядом с «Pixel» или в VIP-зале.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-lg" data-open-booking="Основной зал">Забронировать стол</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span class="brand-text">
+              <span class="brand-name">Aile</span>
+              <span class="brand-sub">Family Restaurant</span>
+            </span>
+          </a>
+          <p class="footer-desc">Семейный ресторан турецкой, европейской и узбекской кухни (Халяль) на Юнусабаде. Игровая зона «Pixel», VIP-залы и собственная доставка.</p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Адрес</h2>
+          <p>Ташкент, Юнусабадский район,<br>19-й квартал, 119 (ул. Юнус-Ота)</p>
+          <p class="footer-hint">Рядом с ТЦ Atlas, базар Сайрам и м. «Туркестан»</p>
+          <a class="footer-link" href="https://maps.google.com/?q=Aile+Restaurant+Tashkent+Yunusabad+19+119" target="_blank" rel="noopener noreferrer">Открыть на карте →</a>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Контакты и график</h2>
+          <ul class="footer-contact-list">
+            <li><a href="tel:+998712079777">+998 71 207-97-77</a></li>
+            <li><a href="tel:+998991079777">+998 99 107-97-77</a></li>
+            <li class="footer-hours">Ежедневно, 10:00 – 22:00</li>
+            <li><a href="https://www.instagram.com/aile_restaurant/" target="_blank" rel="noopener noreferrer">Instagram: @aile_restaurant</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-actions">
+          <h2 class="footer-heading">Быстрая связь</h2>
+          <a class="btn btn-primary btn-block" href="https://t.me/Aileyunusobod" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+          <a class="btn btn-glass btn-block" href="tel:+998712079777">Позвонить</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Aile Family Restaurant · Ташкент</p>
+        <p>Халяль · Бесплатная парковка · Детская зона «Pixel»</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="bookingDialog" class="booking-dialog" aria-labelledby="bookingTitle">
+    <div class="dialog-surface">
+      <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="Закрыть окно бронирования">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div id="bookingFormView">
+        <p class="dialog-kicker">Бронирование стола</p>
+        <h1 id="bookingTitle" class="dialog-title">Ждём вас в Aile</h1>
+        <p class="dialog-subtitle">Заполните короткую форму — мы сформируем готовую заявку, которую можно отправить в Telegram или подтвердить по телефону.</p>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <label class="field">
+              <span>Ваше имя</span>
+              <input type="text" name="name" id="guestName" placeholder="Например, Азиз" autocomplete="name" required autofocus>
+            </label>
+            <label class="field">
+              <span>Телефон</span>
+              <input type="tel" name="phone" id="guestPhone" placeholder="+998 90 123 45 67" autocomplete="tel" inputmode="tel" pattern="\+?[0-9\s\-\(\)]{9,18}" title="Введите номер телефона, например +998 90 123 45 67" required>
+            </label>
+          </div>
+
+          <div class="form-row form-row-3">
+            <label class="field">
+              <span>Дата</span>
+              <input type="date" name="date" id="bookingDate" required>
+            </label>
+            <label class="field">
+              <span>Время</span>
+              <select name="time" id="bookingTime" required>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="17:00">17:00</option>
+                <option value="18:00">18:00</option>
+                <option value="19:00" selected>19:00</option>
+                <option value="20:00">20:00</option>
+                <option value="21:00">21:00</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Гостей</span>
+              <select name="guests" id="bookingGuests" required>
+                <option value="2">2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4" selected>4 гостя</option>
+                <option value="6">6 гостей</option>
+                <option value="8">8 гостей</option>
+                <option value="10+">10+ (банкет)</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Зона или пожелание</span>
+            <select name="zone" id="bookingZone">
+              <option value="Основной зал">Основной зал</option>
+              <option value="Стол у детской зоны «Pixel»">Стол у детской зоны «Pixel»</option>
+              <option value="VIP-зал / Банкет">VIP-зал / Банкет</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Подготовить бронь</button>
+        </form>
+      </div>
+
+      <div id="bookingSuccessView" class="booking-success" hidden>
+        <div class="success-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h2 class="dialog-title">Заявка готова</h2>
+        <p class="dialog-subtitle">Нажмите кнопку ниже — откроется Telegram с уже заполненным текстом заявки, останется только нажать «Отправить».</p>
+
+        <pre class="booking-summary" id="bookingSummary"></pre>
+
+        <div class="success-actions">
+          <a class="btn btn-primary btn-block" id="telegramBookingBtn" href="https://t.me/Aileyunusobod" target="_blank" rel="noopener noreferrer">Отправить бронь в Telegram</a>
+          <a class="btn btn-glass btn-block" href="tel:+998712079777">Позвонить для подтверждения</a>
+          <div class="success-secondary-row">
+            <button type="button" class="btn btn-ghost" id="copyBookingBtn">Скопировать текст</button>
+            <button type="button" class="btn btn-ghost" id="newBookingBtn">Новая заявка</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
